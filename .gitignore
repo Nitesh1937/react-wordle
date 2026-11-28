@@ -1,0 +1,15 @@
+# Third-party packages
+node_modules/
+
+# Compiled assets
+dist/
+
+# Personal editor / assistant settings
+.claude/
+
+# Application logs
+*.log
+npm-debug.log*
+
+# macOS system files
+.DS_Store

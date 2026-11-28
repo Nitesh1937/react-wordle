@@ -1,0 +1,21 @@
+/* Basic page-wide styling; the game-specific rules are in App.css. */
+
+/* Clear browser defaults and make sizing include padding and borders. */
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  /* Use a readable font already available on the user's device. */
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* Dark page background with light foreground text. */
+  background-color: #121213;
+  color: #ffffff;
+
+  /* Keep the game centered and fill at least the viewport height. */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
